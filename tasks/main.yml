@@ -4,6 +4,7 @@
   ansible.builtin.yum:
     name: "{{ vector_url }}"
     state: present
+    disable_gpg_check: true
 - name: Vector | Template file
   ansible.builtin.template:
     src: vector.yml.j2
