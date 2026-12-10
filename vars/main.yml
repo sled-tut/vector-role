@@ -1,5 +1,5 @@
 ---
-vector_url: "https://packages.timber.io/vector/0.33.1/vector-0.33.1-1.x86_64.rpm"
+vector_url: "https://github.com/vectordotdev/vector/releases/download/v0.33.1/vector-0.33.1-1.x86_64.rpm"
 vector_config_dir: "/etc/vector"
 data_dir: "/var/lib/vector"
 sources:
