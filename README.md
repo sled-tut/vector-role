@@ -34,7 +34,7 @@ Including an example of how to use your role (for instance, with variables passe
       hosts: vector
       roles:
          - vector
-    tags: vector
+      tags: vector
 ```
 License
 -------
