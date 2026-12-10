@@ -17,6 +17,7 @@ Role Variables
 | vector_url    | https://github.com/vectordotdev/vector/releases/download/v0.33.1/vector-0.33.1-1.x86_64.rpm    | 
 | vector_config_dir    | /etc/vector    | 
 | data_dir  | /var/lib/vector |
+| endpoints (Clickhouse node) | http://89.169.157.251:8123 |
 
 
 Dependencies
