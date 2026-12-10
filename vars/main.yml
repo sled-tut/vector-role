@@ -16,7 +16,7 @@ sinks:
     type: clickhouse
     database: logs
     table: my_table
-    endpoints: "http://X.X.X.X:8123"
+    endpoints: "http://89.169.157.251:8123"
     healthcheck: false
     compression: gzip
     skip_unknown_fields: true
